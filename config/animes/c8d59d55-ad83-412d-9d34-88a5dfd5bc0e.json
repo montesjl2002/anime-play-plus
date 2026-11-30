@@ -23,7 +23,7 @@
           "nombre": "El Dios que Destruye",
           "etiqueta": "T1 | E1",
           "fechaPublicacion": "2026-11-20T16:43:19.960313",
-          "fechaActualizacion": "2026-11-20T16:43:19.960313",
+          "fechaActualizacion": "2026-11-29T19:10:26.747295",
           "audios": [
             {
               "idioma": "Latino",
@@ -36,11 +36,24 @@
           "nombre": "El Dios de la Destrucción se dirige al planeta de los Kaio",
           "etiqueta": "T1 | E2",
           "fechaPublicacion": "2026-11-20T16:43:19.960313",
-          "fechaActualizacion": "2026-11-20T16:43:19.960313",
+          "fechaActualizacion": "2026-11-29T19:10:26.747295",
           "audios": [
             {
               "idioma": "Latino",
               "videoUrl": "https://streamtape.com/e/zQVMVdPWBWIkD0/%5BAnimeOnlineNinja%5D_Dragon_Ball_Super_Beerus_Latino_02.mp4"
+            }
+          ]
+        },
+        {
+          "id": "5833804d-c6d2-46b5-86f2-1d27c671a22c",
+          "nombre": "El Dios de la Destrucción se dirige a la Tierra",
+          "etiqueta": "T1 | E3",
+          "fechaPublicacion": "2026-11-29T19:10:26.747295",
+          "fechaActualizacion": "2026-11-29T19:10:26.747295",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://streamtape.com/e/go81M6o2qLHql94/%5BAnimeOnlineNinja%5D_Dragon_Ball_Super_Beerus_Latino_03.mp4"
             }
           ]
         }
