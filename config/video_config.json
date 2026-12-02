@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 2,
   "extensions": [
     ".mp4",
     ".m3u8",
@@ -39,8 +39,7 @@
     "cloudwindow.live",
     "voecdn.",
     "ugc-cdn",
-    "dood.wf",
-    "filelions.top"
+    "vidhigh-play.com"
   ],
   "tokenPairs": [
     [
