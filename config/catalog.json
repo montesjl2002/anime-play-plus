@@ -84,6 +84,18 @@
     ]
   },
   {
+    "id": "b073f778-3435-44f5-b1e1-1cad520842c9",
+    "nombre": "Dragon Ball Daima",
+    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/298acc932735d9a731ea39a3db6a613c.jpg",
+    "descripcion": "Goku y su equipo, viviendo en paz, se ven reducidos a su versión infantil por una conspiración. Su única pista apunta al \"Reino Demonio\", y un enigmático Majin llamado Glorio se presenta ante ellos.",
+    "idioma": "LAT",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Shounen"
+    ]
+  },
+  {
     "id": "c8d59d55-ad83-412d-9d34-88a5dfd5bc0e",
     "nombre": "Dragon Ball Super: Beerus",
     "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=85%2Cwidth=480%2Cheight=720/display/keyart/T00389311-base_asset_2x3-en-US",
