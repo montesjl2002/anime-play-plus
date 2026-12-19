@@ -1,50 +1,14 @@
 [
   {
-    "id": "fdde88b1-84b6-46ad-94b6-713e6031cdb6",
-    "nombre": "ASSASSINS PRIDE",
-    "imagen": "https://drive.google.com/uc?export=view&id=1ME8D465LY2McBX0_fS-4VbiDC-_Qox4J",
-    "descripcion": "Melida es una noble sin rastro de magia… o eso parece. Su nuevo tutor, Kufa, oculta un oscuro secreto: no está allí solo para enseñarla, sino para juzgarla. Si ella no manifiesta mana, su verdadera misión es asesinarla.",
-    "idioma": "JAP",
-    "generos": [
-      "Acción",
-      "Fantasía"
-    ]
-  },
-  {
-    "id": "7b21084a-321c-465d-b13a-bf0b5c2abd24",
-    "nombre": "Akame ga Kill!",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/8aa257503ef86474dffd0a518bb57d7a.jpg",
-    "descripcion": "En un imperio corrupto, Tatsumi deja su aldea para salvarla de la pobreza. En su viaje conoce a Akame, una asesina de élite del grupo rebelde Night Raid. Juntos lucharán contra la tiranía del imperio desde las sombras.",
+    "id": "d05181c8-2443-4858-ac83-853abb131026",
+    "nombre": "86 EIGHTY-SIX",
+    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/cc8654d9219c3cfe5429a84c81c45796.jpg",
+    "descripcion": "Los “Juggernaut” son drones de combate supuestamente no tripulados creados por la República de San Magnolia para enfrentar a la “Legión”, las máquinas de guerra del Imperio de Giad. Pero la verdad es otra: los pilota el escuadrón 86, personas marginadas y tratadas como desechables. Entre ellos está Shin, un capitán decidido a luchar hasta el final, aunque solo le espere la muerte en el campo de batalla.",
     "idioma": "LAT",
     "generos": [
       "Acción",
-      "Aventura",
       "Drama",
-      "Fantasía"
-    ]
-  },
-  {
-    "id": "f4e93aea-0451-4b62-aee4-a2b358fd63c1",
-    "nombre": "Akashic Records of Bastard Magical Instructor",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/742c7e5ad57e81191a584a0c9c3072a3.png",
-    "descripcion": "En un mundo en el que magia y ciencia han evolucionado de forma paralela nos encontramos con el Imperio de Alzano, una de las mayores potencias mágicas del mundo. Entre sus fronteras se encuentra la Academia Imperial de Magia de Alzano, una de las más prominentes escuelas de magia del mundo y en la que se puede estudiar magia de altísimo nivel. Todos los que aspiran a ser grandes magos sueñan...",
-    "idioma": "LAT",
-    "generos": [
-      "Acción",
-      "Comedia",
-      "Fantasía",
-      "Shounen"
-    ]
-  },
-  {
-    "id": "e61c953d-6d12-431e-81e4-5489cb9076b6",
-    "nombre": "Am I Actually the Strongest?",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/eceac71dbf61b38c7b94fc14e590c7b2.jpg",
-    "descripcion": "Haruto es un chico tímido y solitario que lleva una vida gris... hasta que el destino interviene. Una diosa lo elige para reencarnar en un mundo completamente distinto, lleno de magia y peligros. Como bendición divina, Haruto recibe un poder mágico oculto a los ojos de los demás, un don único que podría cambiarlo todo... si logra reunir el valor para usarlo.",
-    "idioma": "JAP",
-    "generos": [
-      "Comedia",
-      "Fantasía"
+      "Ciencia Ficción"
     ]
   },
   {
