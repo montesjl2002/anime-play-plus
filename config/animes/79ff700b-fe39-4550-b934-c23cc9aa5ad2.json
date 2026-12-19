@@ -10,6 +10,7 @@
     "Drama",
     "Fantasía"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "ac46d52e-3f97-413c-96fd-77e9736af93b",
