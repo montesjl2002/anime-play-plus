@@ -1012,29 +1012,5 @@
       "Aventura",
       "Fantasía"
     ]
-  },
-  {
-    "id": "804db3d1-bca2-4b7d-907a-17d5aa41a2e3",
-    "nombre": "Tomodachi Game",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/d2280990a50b7a201392d2a0cd7b2cff.jpe",
-    "descripcion": "Cinco buenos amigos se ven envueltos en un inesperado incidente: ha desaparecido el dinero que toda la clase había reunido para una excursión. Las sospechas comienzan a dividir al grupo, pero lo peor está por venir. Pronto se ven forzados a participar en un enigmático juego donde las deudas, los secretos y la confianza se entrelazan, poniendo a prueba no solo su amistad, sino también su capacidad para distinguir la verdad de la traición.",
-    "idioma": "JAP",
-    "generos": [
-      "Drama",
-      "Thriller"
-    ]
-  },
-  {
-    "id": "60001c3a-c901-4839-bd67-90cd85015471",
-    "nombre": "Wise Man's Grandchild",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/908263a2588b24bd827345eb0e57b7e8.jpg",
-    "descripcion": "Un joven muere en un accidente de coche y renace en un nuevo mundo mágico. Él ha enseñado todo lo que alguna vez necesitaría saber, ¡excepto el sentido común!",
-    "idioma": "LAT",
-    "generos": [
-      "Aventura",
-      "Fantasía",
-      "Romance",
-      "Seinen"
-    ]
   }
 ]
