@@ -10,6 +10,7 @@
     "Drama",
     "Romance"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "bbadd654-547a-48c2-9b8b-f5df74f98720",
