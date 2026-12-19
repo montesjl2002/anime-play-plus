@@ -10,6 +10,7 @@
     "Drama",
     "Thriller"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "68eda160-a164-41b0-a41c-7ecfab0d43a5",
