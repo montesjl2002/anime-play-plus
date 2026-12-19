@@ -11,6 +11,7 @@
     "Aventura",
     "Fantasía"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "18e462e1-e2e6-44ec-b7b6-e3c3f1dbe39d",
