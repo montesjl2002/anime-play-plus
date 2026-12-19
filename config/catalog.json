@@ -23,33 +23,6 @@
     ]
   },
   {
-    "id": "b663f68a-fd09-4f15-ba88-0d6ddd776242",
-    "nombre": "Attack on Titan",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/323c82257b2f6567fabbb7bd55bfa753.jpg",
-    "descripcion": "En un mundo devastado por gigantes devoradores de humanos llamados titanes, la humanidad sobrevive confinada tras enormes murallas. Todo cambia cuando un titán colosal rompe las defensas y destruye el hogar de Eren Jaeger, quien, junto a sus amigos Mikasa y Armin, se une a la Legión de Reconocimiento para luchar por la libertad. Sin embargo, descubrirán oscuros secretos que cambiarán todo lo que creían saber sobre los titanes, la guerra y ellos mismos.",
-    "idioma": "LAT",
-    "generos": [
-      "Acción",
-      "Aventura",
-      "Drama",
-      "Fantasía",
-      "Thriller"
-    ]
-  },
-  {
-    "id": "1de76c07-e1ac-4d2e-9698-82c4c553aaeb",
-    "nombre": "BTOOOM!",
-    "imagen": "https://drive.google.com/uc?export=view&id=15K0qjsnrxCQ3tjfTncRvRclYJuWqkxEp",
-    "descripcion": "A sus 22 años, Ryota Sakamoto está desempleado y lleva una vida monótona. Su única gloria está en BTOOOM!, un videojuego donde es uno de los mejores. Pero todo cambia cuando despierta en una isla desierta, forzado a jugar una versión real del juego, armado solo con bombas y sin saber por qué debe luchar a muerte.",
-    "idioma": "LAT",
-    "generos": [
-      "Acción",
-      "Drama",
-      "Ciencia Ficción",
-      "Seinen"
-    ]
-  },
-  {
     "id": "34b73884-fef9-413a-90e5-31a3ffee80b9",
     "nombre": "Chillin’ in Another World with Level 2 Super Cheat Powers",
     "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/3acdb7dfd2032b2836ece09c2fab42a0.jpg",
@@ -108,11 +81,56 @@
     ]
   },
   {
+    "id": "d5a63f75-686d-4aa4-8e95-2a985012795f",
+    "nombre": "Failure Frame: I Became the Strongest and Annihilated Everything with Low-Level Spells",
+    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/6e758b59c9c85d9ae1a4796bd5c20bee.jpg",
+    "descripcion": "Touka siempre pasó desapercibido, y ni siquiera al ser invocado a otro mundo eso cambió. Mientras sus compañeros obtenían grandes poderes, la diosa lo llamó un fracaso y lo arrojó a unas ruinas. Pero sus habilidades \"inútiles\" esconden más de lo que parece… y ahora Touka planea vengarse y mostrar su verdadero poder.",
+    "idioma": "JAP",
+    "generos": [
+      "Acción",
+      "Fantasía"
+    ]
+  },
+  {
+    "id": "6ec68741-dc83-4757-afd8-42400fb6c72a",
+    "nombre": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/f3a538e7f95436d28e5775c058d56ac8.png",
+    "descripcion": "ras morir antes de alcanzar la cúspide de la hechicería, el gran sabio Ephtal renace cuatrocientos años después conservando intactos sus recuerdos, conocimientos y poder. Sin embargo, descubre un mundo donde la magia se ha degradado hasta el punto de que los antiguos hechizos son considerados simples leyendas o milagros. Decidido a restaurar el verdadero legado de los magos, se infiltra en la academia más prestigiosa del continente, donde su sola existencia comenzará a reescribir la historia.",
+    "idioma": "JAP",
+    "generos": [
+      "Aventura",
+      "Fantasía"
+    ]
+  },
+  {
+    "id": "f33459e7-c58d-4967-b300-82a9d6cfa317",
+    "nombre": "From old country bumpkin to master swordsman",
+    "imagen": "https://imgs.search.brave.com/cC-Bzc_tEa1gxvQQaMr1IAVkogz4Rqz8rUlMYFTbvuE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMwLmNicmltYWdl/cy5jb20vd29yZHBy/ZXNzL3dwLWNvbnRl/bnQvdXBsb2Fkcy9z/aGFyZWRpbWFnZXMv/MjAyNS8wMy9mcm9t/LW9sZC1jb3VudHJ5/LWJ1bXBraW4tdG8t/bWFzdGVyLXN3b3Jk/c21hbi1wb3N0ZXIu/anBnP3E9NDkmZml0/PWNvbnRhaW4mdz00/ODAmZHByPTI",
+    "descripcion": "Beryl Gardinant, un humilde maestro de espada de un pequeño pueblo, lleva una vida tranquila enseñando en su dojo. Todo cambia cuando una antigua alumna, ahora comandante de los caballeros del reino, lo invita a convertirse en instructor en la capital. Allí se reencontrará con sus antiguos discípulos, quienes se han convertido en grandes guerreros, y descubrirá que su verdadera habilidad con la espada es mucho mayor de lo que jamás imaginó.",
+    "idioma": "LAT",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía",
+      "Comedia"
+    ]
+  },
+  {
     "id": "42712e62-c289-4dc3-bd9f-c2db54b73b35",
     "nombre": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
     "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/31eceb5185603241bf8f07e1be0f039c.jpg",
     "descripcion": "¡Una oportunidad de regresar! Un niño acosado durante toda su vida descubre una puerta misteriosa que lo invita a un mundo lleno de magia, monstruos y artefactos invaluables. Lo más sorprendente: puede llevarse lo que quiera al regresar a la Tierra. Pero este viaje cambiará su vida para siempre.",
     "idioma": "LAT",
+    "generos": [
+      "Fantasía"
+    ]
+  },
+  {
+    "id": "68279bd7-6516-4543-957a-fc0febfda374",
+    "nombre": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
+    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/072dd48ed0261adfe26df2435932895a.jpg",
+    "descripcion": "En el mundo de la magia, el linaje, la aptitud y el esfuerzo lo son todo. Un hechicero sin sangre noble ni talento murió lamentando no haber estudiado más. Reencarnado como Lloyd, el séptimo príncipe del reino de Saloum, ahora posee un linaje poderoso, un talento prodigioso y todos sus recuerdos. Esta vez, nada le impedirá dominar la magia que antes le fue negada.",
+    "idioma": "JAP",
     "generos": [
       "Fantasía"
     ]
