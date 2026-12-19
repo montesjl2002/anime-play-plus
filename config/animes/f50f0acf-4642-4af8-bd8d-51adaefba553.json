@@ -13,6 +13,7 @@
     "Ciencia ficción",
     "Artes marciales"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "27f65f02-d733-4fc1-b9f4-f4079c7b2119",
