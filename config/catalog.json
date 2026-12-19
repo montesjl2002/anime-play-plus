@@ -737,53 +737,5 @@
       "Ciencia Ficción",
       "Sobrenatural"
     ]
-  },
-  {
-    "id": "482949e4-e355-4a94-91cf-eea8617c3bdb",
-    "nombre": "The Misfit of Demon King Academy",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/c1747000b39a1abd51fa79c9a69cc58c.jpg",
-    "descripcion": "El legendario Rey Demonio Anos Voldigor se reencarna tras 2000 años. Pero sus habilidades lo llevan a la academia de futuros Reyes Demonio… ¡y lo convierten en un completo inadaptado! Tras erradicar humanos, espíritus e incluso dioses, Anos se cansó de la batalla eterna y soñaba con una vida pacífica en su nueva reencarnación.",
-    "idioma": "LAT",
-    "generos": [
-      "Aventura",
-      "Fantasía",
-      "Romance",
-      "Shounen"
-    ]
-  },
-  {
-    "id": "4e55b0a1-6736-41a5-ac5e-010975533686",
-    "nombre": "The Most Notorious \"Talker\" Runs the World's Greatest Clan",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/b4b1f08ef896b230c1194cdb1d484029.jpg",
-    "descripcion": "Nieto del legendario Seeker Overdeath, Noel sueña con superarlo. Pero hay un problema: es un simple Talker, la clase más débil. Sin rendirse, usa su astucia y carisma para reunir aliados, trazar estrategias y fundar el clan más poderoso del mundo. Ahora, como el Talker más famoso, Noel no se detendrá ante nada para llegar a la cima.",
-    "idioma": "JAP",
-    "generos": [
-      "Fantasía"
-    ]
-  },
-  {
-    "id": "a46a2acb-eae1-40e1-8087-b89e9f16ac87",
-    "nombre": "The Rising of the Shield Hero",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/e5d61ac62e1ccf624e1d7507ec1758bb.jpg",
-    "descripcion": "Iwatani Naofumi es un otaku común hasta que un libro en la biblioteca lo transporta a un mundo fantástico, donde se convierte en el Héroe del Escudo, uno de los Cuatro Héroes Cardinales. Aunque al principio sueña con una gran aventura, pronto es traicionado y pierde todo: su dinero, su honor y el respeto de los demás.",
-    "idioma": "LAT",
-    "generos": [
-      "Acción",
-      "Aventura",
-      "Drama",
-      "Fantasía",
-      "Seinen"
-    ]
-  },
-  {
-    "id": "3940d90b-b475-42d6-9210-fe86bc5ae804",
-    "nombre": "The Strongest Magician in the Demon Lord's Army Was a Human",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/5dbd11ffb1dab0f623ec661d2aec6dbe.jpg",
-    "descripcion": "Ike es un poderoso mago y líder de la Brigada Inmortal, parte del Séptimo Cuerpo del Rey Demonio. Conquista fortalezas y derrota ejércitos humanos él solo. Pero guarda un secreto que nadie conoce, ni siquiera el Rey Demonio: ¡es humano! ¿Podrá mantener su identidad oculta y lograr la paz entre humanos y demonios?",
-    "idioma": "JAP",
-    "generos": [
-      "Aventura",
-      "Fantasía"
-    ]
   }
 ]
