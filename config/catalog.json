@@ -673,31 +673,5 @@
     "generos": [
       "Fantasía"
     ]
-  },
-  {
-    "id": "2608a1e7-0133-4732-b387-5d82ee8b1a33",
-    "nombre": "The Eminence in Shadow",
-    "imagen": "https://drive.google.com/uc?export=view&id=1skBtFymIiBPp3h4qQXhp6lDNWKQRo0MH",
-    "descripcion": "Tal cual como todos adoraban héroes en su niñez, cierto adolescente adoraba los poderes que se esconden en las sombras. Tras haber ocultado su fuerza y viviendo la vida mediocre de un mob durante el día y entrenando descontroladamente por la noche, él finalmente reencarna en un mundo diferente y gana el poder definitivo. El adolescente que solo juega a ser una eminencia en las sombras, sus subordinados confusos, y una gigante organización en las sombras que es pisoteada… Esta es la historia de un adolescente que adoraba esos poderes en las sombras y que posiblemente llegue a reinar en las sombras de otro mundo.",
-    "idioma": "JAP",
-    "generos": [
-      "Acción",
-      "Comedia",
-      "Fantasía",
-      "Harem",
-      "Isekai",
-      "Parodia"
-    ]
-  },
-  {
-    "id": "04a9c346-f67c-4756-bd87-1a13179f6950",
-    "nombre": "The Frontier Lord Begins with Zero Subjects",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/29af68bb77fbdab9faaa018f7b7dbb4c.png",
-    "descripcion": "Tras pasar décadas luchando en la guerra, Dias regresa como un héroe y recibe un territorio como recompensa. Sin embargo, el lugar resulta ser una inmensa llanura desolada donde parece imposible construir un futuro. Mientras intenta adaptarse a una vida lejos del campo de batalla, conocerá a Alna, una misteriosa chica con cuernos que le mostrará que esas tierras esconden secretos y un potencial mucho mayor de lo que cualquiera podría imaginar.",
-    "idioma": "JAP",
-    "generos": [
-      "Aventura",
-      "Fantasía"
-    ]
   }
 ]
