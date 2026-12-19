@@ -12,6 +12,7 @@
     "Drama",
     "Ciencia Ficción"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "8ae4dbb6-304b-4745-8b33-80b32fbcac90",
