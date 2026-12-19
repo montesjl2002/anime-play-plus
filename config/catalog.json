@@ -25,19 +25,6 @@
     ]
   },
   {
-    "id": "f33459e7-c58d-4967-b300-82a9d6cfa317",
-    "nombre": "From old country bumpkin to master swordsman",
-    "imagen": "https://imgs.search.brave.com/cC-Bzc_tEa1gxvQQaMr1IAVkogz4Rqz8rUlMYFTbvuE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMwLmNicmltYWdl/cy5jb20vd29yZHBy/ZXNzL3dwLWNvbnRl/bnQvdXBsb2Fkcy9z/aGFyZWRpbWFnZXMv/MjAyNS8wMy9mcm9t/LW9sZC1jb3VudHJ5/LWJ1bXBraW4tdG8t/bWFzdGVyLXN3b3Jk/c21hbi1wb3N0ZXIu/anBnP3E9NDkmZml0/PWNvbnRhaW4mdz00/ODAmZHByPTI",
-    "descripcion": "Beryl Gardinant, un humilde maestro de espada de un pequeño pueblo, lleva una vida tranquila enseñando en su dojo. Todo cambia cuando una antigua alumna, ahora comandante de los caballeros del reino, lo invita a convertirse en instructor en la capital. Allí se reencontrará con sus antiguos discípulos, quienes se han convertido en grandes guerreros, y descubrirá que su verdadera habilidad con la espada es mucho mayor de lo que jamás imaginó.",
-    "idioma": "LAT",
-    "generos": [
-      "Acción",
-      "Aventura",
-      "Fantasía",
-      "Comedia"
-    ]
-  },
-  {
     "id": "3dcbf777-3975-4c30-a351-047e50df631b",
     "nombre": "Gamers!",
     "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/98f94178329c46c723333b638ce05103.jpg",
@@ -796,29 +783,6 @@
     "idioma": "JAP",
     "generos": [
       "Aventura",
-      "Fantasía"
-    ]
-  },
-  {
-    "id": "a44ee635-94d4-47ce-967b-38de85047bb4",
-    "nombre": "The Villager of Level 999",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/12ef246b33a4112986ba6a0cde041df1.png",
-    "descripcion": "En el mundo de Earthclear, el destino de cada persona queda sellado desde su nacimiento por un rol predeterminado, y el de Aldeano es considerado el más débil y sin futuro. Mientras la mayoría jamás supera el nivel 5, Koji Kagami rompe todas las reglas al alcanzar el increíble nivel 999. Durante una expedición conoce a Alice, la hija del Rey Demonio, y descubre que ambos comparten un mismo ideal: poner fin a la guerra y lograr la convivencia entre humanos y demonios. Con un poder que desafía el destino y un sueño que amenaza el equilibrio del mundo, Koji deberá enfrentarse a quienes harán cualquier cosa para impedir que esa paz se haga realidad.",
-    "idioma": "JAP",
-    "generos": [
-      "Acción",
-      "Aventura",
-      "Fantasía"
-    ]
-  },
-  {
-    "id": "79ff700b-fe39-4550-b934-c23cc9aa5ad2",
-    "nombre": "The Water Magician",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480/catalog/crunchyroll/82d8dfc32568a43fad8efe728c6f95d6.jpg",
-    "descripcion": "Ryo soñaba con una vida en paz tras la reencarnación, pero despierta en un desierto plagado de monstruos. Gracias a la magia del agua y su juventud eterna, sobrevive veinte años y se convierte en un mago legendario. Todo cambia al conocer a Abel, un caballero que lo pone en el centro de la atención mágica. Así comienza la aventura del Mago del Agua.",
-    "idioma": "JAP",
-    "generos": [
-      "Drama",
       "Fantasía"
     ]
   }
