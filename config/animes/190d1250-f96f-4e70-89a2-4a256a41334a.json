@@ -10,6 +10,7 @@
     "Acción",
     "Comedía"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "12be1a70-51e4-4786-bbbd-2bc239a27718",
