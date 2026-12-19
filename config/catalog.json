@@ -37,6 +37,28 @@
     ]
   },
   {
+    "id": "3b610120-87ed-43ab-9300-ed67c236cfe4",
+    "nombre": "Mushoku Tensei Jobless Reincarnation",
+    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/4b6a37e382ef65c121f10c4bc40c8b05.png",
+    "descripcion": "Tras morir atropellado a los 34 años, un hombre recibe una segunda oportunidad al reencarnar como Rudeus Greyrat, un niño en un mundo lleno de magia. Conservando los recuerdos de su vida pasada, decide aprovechar esta nueva oportunidad para cambiar su destino. Con su talento para la magia y nuevos compañeros, Rudeus emprenderá un viaje lleno de aventuras, peligros y descubrimientos.",
+    "idioma": "LAT",
+    "generos": [
+      "Drama",
+      "Fantasía",
+      "Seinen"
+    ]
+  },
+  {
+    "id": "2b2f0d07-d4a6-4707-a323-c8866853127e",
+    "nombre": "My Tiny Senpai",
+    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480/catalog/crunchyroll/24347b54d4ff2aeded99bb79437ae1d4.jpg",
+    "descripcion": "Shinozaki se siente atraído por su superiora en la empresa, Shiori Katase. Katase es muy pequeñita pero tan adorable que Shinozaki no puede evitar ponerse nervioso a su lado.",
+    "idioma": "LAT",
+    "generos": [
+      "Comedia"
+    ]
+  },
+  {
     "id": "cdacbb13-b08d-49fd-8f77-1f260a447ef6",
     "nombre": "Solo Leveling",
     "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/f2d6d93f5ba4a24bcb3b0d1322a645ff.jpg",
