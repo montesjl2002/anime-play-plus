@@ -12,68 +12,6 @@
     ]
   },
   {
-    "id": "b663f68a-fd09-4f15-ba88-0d6ddd776242",
-    "nombre": "Attack on Titan",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/323c82257b2f6567fabbb7bd55bfa753.jpg",
-    "descripcion": "En un mundo devastado por gigantes devoradores de humanos llamados titanes, la humanidad sobrevive confinada tras enormes murallas. Todo cambia cuando un titán colosal rompe las defensas y destruye el hogar de Eren Jaeger, quien, junto a sus amigos Mikasa y Armin, se une a la Legión de Reconocimiento para luchar por la libertad. Sin embargo, descubrirán oscuros secretos que cambiarán todo lo que creían saber sobre los titanes, la guerra y ellos mismos.",
-    "idioma": "LAT",
-    "generos": [
-      "Acción",
-      "Aventura",
-      "Drama",
-      "Fantasía",
-      "Thriller"
-    ]
-  },
-  {
-    "id": "1de76c07-e1ac-4d2e-9698-82c4c553aaeb",
-    "nombre": "BTOOOM!",
-    "imagen": "https://drive.google.com/uc?export=view&id=15K0qjsnrxCQ3tjfTncRvRclYJuWqkxEp",
-    "descripcion": "A sus 22 años, Ryota Sakamoto está desempleado y lleva una vida monótona. Su única gloria está en BTOOOM!, un videojuego donde es uno de los mejores. Pero todo cambia cuando despierta en una isla desierta, forzado a jugar una versión real del juego, armado solo con bombas y sin saber por qué debe luchar a muerte.",
-    "idioma": "LAT",
-    "generos": [
-      "Acción",
-      "Drama",
-      "Ciencia Ficción",
-      "Seinen"
-    ]
-  },
-  {
-    "id": "ec8d50ef-6575-4551-9285-191087de9263",
-    "nombre": "Battle Game in 5 Seconds",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/3ab3de1e70346032d43e4235b00d2e87.jpg",
-    "descripcion": "Akira es un joven al que le encanta jugar. Por algún motivo que desconoce aparece en una sala donde le dicen que deberá pelear con poderes.",
-    "idioma": "LAT",
-    "generos": [
-      "Acción",
-      "Drama",
-      "Sobrenatural",
-      "Thriller"
-    ]
-  },
-  {
-    "id": "c871655f-0cdd-4a49-84f1-fee88559c279",
-    "nombre": "Berserk of Gluttony",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/a5ebfaaf02d69d1c0b254f4a49c43082.jpg",
-    "descripcion": "Fate es un humilde guardia de castillo en un mundo donde el valor de una persona se mide por sus habilidades. Sin embargo, la única que él posee se llama Gula, y su aparente función es solo hacerle sentir un hambre insaciable. Marginado y ridiculizado, lleva una vida sombría y sin esperanza. Pero todo cambia el día en que un grupo de bandidos irrumpe en el castillo. A partir de ese momento, Fate descubrirá que su habilidad esconde un oscuro y poderoso secreto. Así comienza la historia de un joven sin talento que, contra todo pronóstico, comienza su ascenso hacia lo más alto.",
-    "idioma": "",
-    "generos": [
-      "Acción",
-      "Drama",
-      "Fantasía"
-    ]
-  },
-  {
-    "id": "a8ebe9e7-55e6-439b-9509-230eee24a587",
-    "nombre": "Campfire Cooking in Another World with My Absurd Skills",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/6bb16816cd77b6e7cc4f6d8a5ddc9e90.jpg",
-    "descripcion": "Tsuyoshi Mukoda es un oficinista cualquiera al que de repente transportan a otro mundo. La habilidad única que obtiene al llegar a este nuevo mundo es una que parece un tanto inútil, “Supermercado Online”. Al inicio Mukoda está muy deprimido, ¡pero resulta que toda la comida moderna que puede proporcionar a este nuevo mundo con su nueva habilidad tiene algunos efectos increíbles!",
-    "idioma": "LAT",
-    "generos": [
-      "Fantasía"
-    ]
-  },
-  {
     "id": "34b73884-fef9-413a-90e5-31a3ffee80b9",
     "nombre": "Chillin’ in Another World with Level 2 Super Cheat Powers",
     "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/3acdb7dfd2032b2836ece09c2fab42a0.jpg",
