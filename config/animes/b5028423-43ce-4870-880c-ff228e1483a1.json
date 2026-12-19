@@ -13,6 +13,7 @@
     "Ciencia Ficción",
     "Sobrenatural"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "f649d3aa-3c68-4e8b-b327-64e558be27e8",
