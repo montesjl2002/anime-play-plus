@@ -14,6 +14,7 @@
     "Escolar",
     "Videojuegos"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "ace33e2e-855f-4e0b-8be7-cc6dc18b392a",
