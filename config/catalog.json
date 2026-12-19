@@ -37,18 +37,6 @@
     ]
   },
   {
-    "id": "3b610120-87ed-43ab-9300-ed67c236cfe4",
-    "nombre": "Mushoku Tensei Jobless Reincarnation",
-    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/4b6a37e382ef65c121f10c4bc40c8b05.png",
-    "descripcion": "Tras morir atropellado a los 34 años, un hombre recibe una segunda oportunidad al reencarnar como Rudeus Greyrat, un niño en un mundo lleno de magia. Conservando los recuerdos de su vida pasada, decide aprovechar esta nueva oportunidad para cambiar su destino. Con su talento para la magia y nuevos compañeros, Rudeus emprenderá un viaje lleno de aventuras, peligros y descubrimientos.",
-    "idioma": "LAT",
-    "generos": [
-      "Drama",
-      "Fantasía",
-      "Seinen"
-    ]
-  },
-  {
     "id": "2b2f0d07-d4a6-4707-a323-c8866853127e",
     "nombre": "My Tiny Senpai",
     "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480/catalog/crunchyroll/24347b54d4ff2aeded99bb79437ae1d4.jpg",
@@ -56,6 +44,42 @@
     "idioma": "LAT",
     "generos": [
       "Comedia"
+    ]
+  },
+  {
+    "id": "e1d05257-b72e-4c35-97d7-b5fb3748f6f4",
+    "nombre": "Noble Reincarnation: Born Blessed, So I’ll Obtain Ultimate Power",
+    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/da7fd478a4c4ab41d3cc4e2cb06a4291.png",
+    "descripcion": "Noah, el niño de seis años más fuerte del mundo, reencarna como el decimotercer hijo del emperador. Dotado de un nivel máximo infinito y de una habilidad aterradora capaz de copiar el poder de cualquiera que le jure lealtad, su existencia está muy lejos de ser tranquila. Tras el resplandor de la alta sociedad imperial se esconde un nido de conspiraciones, intrigas y luchas de poder donde incluso un prodigio absoluto puede convertirse en una pieza más del tablero.",
+    "idioma": "JAP",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ]
+  },
+  {
+    "id": "4755df2e-0a2c-42eb-80ec-21450a615b95",
+    "nombre": "Our Dating Story: The Experienced You and The Inexperienced Me",
+    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=90,width=480,height=720/catalog/crunchyroll/f68d42606a0985497732ce683d715d6a.jpe",
+    "descripcion": "Ryuto Kashima, un chico introvertido, termina saliendo con Runa Shirakawa, la chica más popular de la escuela, tras perder una apuesta. Contra todo pronóstico, ella acepta. ¿Podrá florecer el amor entre dos personas tan distintas?",
+    "idioma": "JAP",
+    "generos": [
+      "Drama",
+      "Romance"
+    ]
+  },
+  {
+    "id": "601034cb-307a-4374-a097-ea18169bd8b3",
+    "nombre": "Overlord",
+    "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/59dd9785564f46c3cf2a18b38149f5a1.jpg",
+    "descripcion": "Cuando un popular MMORPG anuncia su cierre definitivo, el veterano jugador Momonoga decide quedarse en él hasta el mismo cierre, sin salir. El problema es que pasa la horra de cierre y él no se desconecta, pero los NPC han ganado conciencia propia. ¿Está atrapado?",
+    "idioma": "LAT",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía",
+      "Sobrenatural"
     ]
   },
   {
