@@ -9,6 +9,7 @@
   "generos": [
     "Comedia"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "d4868d0d-721c-491b-a44c-6377c1c400c5",
