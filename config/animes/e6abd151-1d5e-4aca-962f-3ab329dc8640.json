@@ -10,6 +10,7 @@
     "Acción",
     "Ciencia Ficción"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "7678a8bf-c573-48e4-905e-d15be4862dcb",
