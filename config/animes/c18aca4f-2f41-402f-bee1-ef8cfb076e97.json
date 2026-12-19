@@ -12,6 +12,7 @@
     "Comedia",
     "Ciencia Ficción"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "979d2ae7-ec46-4599-8503-a4f8ad5a61ab",
