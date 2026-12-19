@@ -12,6 +12,7 @@
     "Fantasía",
     "Ciencia Ficción"
   ],
+  "visible": false,
   "temporadas": [
     {
       "id": "3963cfc9-ed98-4c8f-9ed8-2fa3faeeb09b",
