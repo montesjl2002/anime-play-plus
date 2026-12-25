@@ -1,0 +1,46 @@
+name: Push de avisos
+on:
+  push:
+    branches: [master]
+    paths: [config/avisos.json]
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+      - run: pip install google-auth requests
+      - name: Enviar solo los avisos nuevos
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import AuthorizedSession
+
+          actual = json.load(open('config/avisos.json', encoding='utf-8'))
+          r = subprocess.run(['git', 'show', 'HEAD~1:config/avisos.json'],
+                             capture_output=True, text=True, encoding='utf-8')
+          antes = {a['id'] for a in json.loads(r.stdout)} if r.returncode == 0 else set()
+
+          info = json.loads(os.environ['FIREBASE_SA'])
+          s = AuthorizedSession(service_account.Credentials.from_service_account_info(
+              info, scopes=['https://www.googleapis.com/auth/firebase.messaging']))
+          url = f"https://fcm.googleapis.com/v1/projects/{info['project_id']}/messages:send"
+
+          for a in actual:
+              if a['id'] in antes:
+                  continue
+              res = s.post(url, json={'message': {
+                  'topic': 'avisos',
+                  'notification': {'title': a.get('titulo') or 'Aviso',
+                                   'body': a.get('mensaje', '')[:500]},
+                  'android': {'priority': 'high',
+                              'notification': {'channel_id': 'avisos', 'tag': a['id']}},
+              }})
+              print(a['id'], res.status_code, res.text)
+              res.raise_for_status()
+          PY
