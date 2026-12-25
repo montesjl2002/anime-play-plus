@@ -4,5 +4,11 @@
     "titulo": "AVISO IMPORTANTE",
     "mensaje": "Debido a cambios en las páginas externas de donde obtenemos los animes, algunas fuentes han sido retiradas o han cambiado de dominio.\r\n\r\nEsto puede provocar que ciertos animes no estén disponibles o presenten errores al reproducirse.\r\n\r\nEstamos trabajando para actualizar las fuentes y restablecer el contenido lo antes posible.\r\n\r\n🙏 Gracias por su paciencia y comprensión.",
     "fecha": "2026-12-19T13:36:21.397598"
+  },
+  {
+    "id": "d248a57c-9f08-4e7f-9888-e3406aca659a",
+    "titulo": "Nueva versión",
+    "mensaje": "Actualiza la app a la nueva versión",
+    "fecha": "2026-12-25T16:03:22.496616"
   }
 ]
