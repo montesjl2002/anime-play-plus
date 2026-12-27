@@ -6,7 +6,7 @@
   "banner": "https://drive.google.com/thumbnail?id=1C0WuuYbIgJbMC8IXkP2X2CezvJY9xjLa&sz=w1600",
   "anio": 2026,
   "estado": "En emisión",
-  "idioma": "JAP",
+  "idioma": "",
   "generos": [
     "Acción",
     "Aventura",
@@ -23,13 +23,17 @@
           "nombre": "Elymas, el caballero pesado",
           "etiqueta": "T1 | E1",
           "fechaPublicacion": "2026-07-23T17:46:05.826994",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
               "videoUrl": "https://www.mp4upload.com/embed-e9emzbj13d3e.html",
               "inicio": "65",
               "termina": "150"
+            },
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://playmogo.com/e/5bgxllk5zoy9"
             }
           ]
         },
@@ -38,13 +42,17 @@
           "nombre": "La amenazante araña mono",
           "etiqueta": "T1 | E2",
           "fechaPublicacion": "2026-07-23T17:46:05.826994",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
               "videoUrl": "https://www.mp4upload.com/embed-2wvpk5v0mzpz.html",
               "inicio": "180",
               "termina": "265"
+            },
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://playmogo.com/e/vkbzpriqbr1v"
             }
           ]
         },
@@ -53,13 +61,17 @@
           "nombre": "La misión de asalto",
           "etiqueta": "T1 | E3",
           "fechaPublicacion": "2026-07-23T17:46:05.826994",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
               "videoUrl": "https://www.mp4upload.com/embed-g9mvh12ex1cv.html",
               "inicio": "165",
               "termina": "250"
+            },
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://brittanytotalunder.com/e/26ecu3w00xr6"
             }
           ]
         },
@@ -68,7 +80,7 @@
           "nombre": "Evolución de la existencia",
           "etiqueta": "T1 | E4",
           "fechaPublicacion": "2026-07-23T17:46:05.826994",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -83,7 +95,7 @@
           "nombre": "El colmillo de la locura latente",
           "etiqueta": "T1 | E5",
           "fechaPublicacion": "2026-08-10T08:20:36.089157",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -96,7 +108,7 @@
           "nombre": "Ruche, la pierrot",
           "etiqueta": "T1 | E6",
           "fechaPublicacion": "2026-08-10T08:20:36.089157",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -109,7 +121,7 @@
           "nombre": "A cazar la raana dorada",
           "etiqueta": "T1 | E7",
           "fechaPublicacion": "2026-08-15T18:46:29.222983",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -122,7 +134,7 @@
           "nombre": "Errancia",
           "etiqueta": "T1 | E8",
           "fechaPublicacion": "2026-08-20T16:37:07.600897",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -135,7 +147,7 @@
           "nombre": "Maestro",
           "etiqueta": "T1 | E9",
           "fechaPublicacion": "2026-08-27T21:15:55.524143",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -148,7 +160,7 @@
           "nombre": "Negociación",
           "etiqueta": "T1 | E10",
           "fechaPublicacion": "2026-09-07T12:03:59.125487",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -161,7 +173,7 @@
           "nombre": "Un pasado ineludible",
           "etiqueta": "T1 | E11",
           "fechaPublicacion": "2026-09-12T19:03:15.947593",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -174,7 +186,7 @@
           "nombre": "Malicia, el maestro espadachín",
           "etiqueta": "T1 | E12",
           "fechaPublicacion": "2026-11-03T10:54:10.221641",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -187,7 +199,7 @@
           "nombre": "Lacoryna, Ciudad de Aventureros",
           "etiqueta": "T1 | E13",
           "fechaPublicacion": "2026-11-03T10:54:10.221641",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -200,7 +212,7 @@
           "nombre": "Gigante de mithril",
           "etiqueta": "T1 | E14",
           "fechaPublicacion": "2026-11-03T10:54:10.221641",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -213,7 +225,7 @@
           "nombre": "Señor de los sueños del agujero de los sueños",
           "etiqueta": "T1 | E15",
           "fechaPublicacion": "2026-11-03T10:54:10.221641",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -226,7 +238,7 @@
           "nombre": "Ningún defensor se salva",
           "etiqueta": "T1 | E16",
           "fechaPublicacion": "2026-11-03T10:54:10.221641",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -239,7 +251,7 @@
           "nombre": "Maestra del gremio Haillen",
           "etiqueta": "T1 | E17",
           "fechaPublicacion": "2026-11-03T10:54:10.221641",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -252,7 +264,7 @@
           "nombre": "Herrero Veruga",
           "etiqueta": "T1 | E18",
           "fechaPublicacion": "2026-11-03T10:54:10.221641",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -265,7 +277,7 @@
           "nombre": "La emperatriz del clan de pescadores",
           "etiqueta": "T1 | E19",
           "fechaPublicacion": "2026-11-20T16:56:36.380688",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -278,7 +290,7 @@
           "nombre": "Hilde, la espadachina mágica",
           "etiqueta": "T1 | E20",
           "fechaPublicacion": "2026-11-20T16:56:36.380688",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -291,7 +303,7 @@
           "nombre": "El Filo Ígneo Negro",
           "etiqueta": "T1 | E21",
           "fechaPublicacion": "2026-11-20T16:56:36.380688",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -304,7 +316,7 @@
           "nombre": "Kelt, el cazador, y Maebel, la sacerdotisa",
           "etiqueta": "T1 | E22",
           "fechaPublicacion": "2026-12-04T13:08:04.325637",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
@@ -317,7 +329,7 @@
           "nombre": "La Parca de tres brazos",
           "etiqueta": "T1 | E23",
           "fechaPublicacion": "2026-12-04T13:08:04.325637",
-          "fechaActualizacion": "2026-12-27T11:03:47.813352",
+          "fechaActualizacion": "2026-12-27T11:42:15.046362",
           "audios": [
             {
               "idioma": "SubJapones",
