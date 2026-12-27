@@ -1,0 +1,35 @@
+{
+  "id": "3b0a482c-d662-4598-a1a1-065816f11302",
+  "nombre": "The Body of Serious You",
+  "descripcion": "Tras abandonar el judo, Azusa comienza una nueva etapa universitaria. Una experiencia inesperada con Takuma, su amigo de la infancia, despertará sentimientos y emociones que cambiarán su relación.",
+  "imagen": "https://cdn.hentaijk.com/assets/images/animes/image/majime-na-kimi-ni-hamaru-karada-the-animation.jpg?v=1796915315",
+  "banner": "https://drive.google.com/thumbnail?id=1otgw_WQCH7lazH6wIWwE9d5r3AYGQeN1&sz=w1600",
+  "anio": 0,
+  "estado": "En emisión",
+  "idioma": "JAP",
+  "generos": [
+    "+18"
+  ],
+  "temporadas": [
+    {
+      "id": "d73be085-0d55-4158-808f-d783408516c3",
+      "numero": 1,
+      "nombre": "1era Temporada",
+      "episodios": [
+        {
+          "id": "de2ac1b7-23ec-4390-acb3-b0590031bb9a",
+          "nombre": "",
+          "etiqueta": "T1 | E1",
+          "fechaPublicacion": "2026-12-26T21:11:40.204955",
+          "fechaActualizacion": "2026-12-26T21:11:40.204955",
+          "audios": [
+            {
+              "idioma": "SubJapones",
+              "videoUrl": "https://hentaijk.com/jkplayer/tengu?u=ZGxpYm9uamdzbGJoX19kZEwwNTEyM2pDOE1VX19jdXJyZW50bHk=&t=30055af8152fe371086950f81e77b6ef&op=MjQ1OQ=="
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
