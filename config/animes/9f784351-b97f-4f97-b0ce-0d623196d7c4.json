@@ -1,0 +1,155 @@
+{
+  "id": "9f784351-b97f-4f97-b0ce-0d623196d7c4",
+  "nombre": "The Apothecary Diaries",
+  "descripcion": "The Apothecary Diaries nos sumerge en un fascinante mundo de misterios, intrigas palaciegas y secretos medicinales. La historia sigue a Maomao, una joven apasionada por la medicina y experta en venenos que, tras ser secuestrada y vendida como sirvienta al palacio imperial, intenta pasar desapercibida hasta recuperar su libertad. Sin embargo, su extraordinario conocimiento y su aguda capacidad de observación pronto la involucran en una serie de extraños sucesos que pondrán a prueba su ingenio y la llevarán a descubrir secretos que se esconden tras los muros del palacio.",
+  "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=85%2Cwidth=480,height=720/display/keyart/T00325113-base_asset_2x3-en-US",
+  "banner": "https://drive.google.com/thumbnail?id=1vHOsnLPKQLmEhYG5zVlOzsAgMi6VNdvs&sz=w1600",
+  "anio": 2023,
+  "estado": "Finalizado",
+  "idioma": "LAT",
+  "generos": [
+    "Drama",
+    "Seinen",
+    "Romance",
+    "Villanos"
+  ],
+  "temporadas": [
+    {
+      "id": "7795e487-0b71-40fc-b4aa-364c18902000",
+      "numero": 1,
+      "nombre": "1era Temporada",
+      "episodios": [
+        {
+          "id": "f61d5527-7b5a-47d3-afe4-52cbd5e6bd9a",
+          "nombre": "Maomao",
+          "etiqueta": "T1 | E1",
+          "fechaPublicacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://www.mp4upload.com/embed-gmf59d6bfhwi.html"
+            }
+          ]
+        },
+        {
+          "id": "b09e19aa-686b-4ca9-9198-0051a1b77e04",
+          "nombre": "La boticaria distante",
+          "etiqueta": "T1 | E2",
+          "fechaPublicacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://my3cloud.com/e/v1v08jykmrcf"
+            }
+          ]
+        },
+        {
+          "id": "85652870-f8a8-482f-8f6c-f5bb372cb6a1",
+          "nombre": "La inquietante cuestión del espíritu",
+          "etiqueta": "T1 | E3",
+          "fechaPublicacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://www.mp4upload.com/embed-5i4olwi7onls.html"
+            }
+          ]
+        },
+        {
+          "id": "a25163eb-133d-43cd-acfd-1aa02f9e1abc",
+          "nombre": "La amenaza",
+          "etiqueta": "T1 | E4",
+          "fechaPublicacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://my3cloud.com/e/9300l37x58mg"
+            }
+          ]
+        },
+        {
+          "id": "ad3e0c95-d604-48ba-bc9b-313009d6c5d7",
+          "nombre": "Operaciones encubiertas",
+          "etiqueta": "T1 | E5",
+          "fechaPublicacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://www.mp4upload.com/embed-q10heomg5ipo.html"
+            }
+          ]
+        },
+        {
+          "id": "a4a99a3e-0b09-4499-bd67-168d723ebd15",
+          "nombre": "La fiesta del jardín",
+          "etiqueta": "T1 | E6",
+          "fechaPublicacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://www.mp4upload.com/embed-m8ep4dyn8quq.html"
+            }
+          ]
+        },
+        {
+          "id": "25ecd484-d012-4488-a4e4-30a6e6b7b922",
+          "nombre": "Vuelta a casa",
+          "etiqueta": "T1 | E7",
+          "fechaPublicacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://my3cloud.com/e/c5acjbjd4xv2"
+            }
+          ]
+        },
+        {
+          "id": "0b2a2c41-b775-4f73-a7f8-53745dc8068e",
+          "nombre": "Tallos de trigo",
+          "etiqueta": "T1 | E8",
+          "fechaPublicacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://my3cloud.com/e/m8qe6g729vzg"
+            }
+          ]
+        },
+        {
+          "id": "4c3686ac-504d-4bfb-9cb3-adb4648a1413",
+          "nombre": "¿Suicidio o asesinato?",
+          "etiqueta": "T1 | E9",
+          "fechaPublicacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://my3cloud.com/e/bxynm9ljt786"
+            }
+          ]
+        },
+        {
+          "id": "606516c8-246e-4657-9f13-62a292f58c03",
+          "nombre": "Miel",
+          "etiqueta": "T1 | E10",
+          "fechaPublicacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://my3cloud.com/e/r0zhlvc7t1wj"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
