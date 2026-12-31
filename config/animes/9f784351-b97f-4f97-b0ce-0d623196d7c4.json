@@ -5,7 +5,7 @@
   "imagen": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=85%2Cwidth=480,height=720/display/keyart/T00325113-base_asset_2x3-en-US",
   "banner": "https://drive.google.com/thumbnail?id=1vHOsnLPKQLmEhYG5zVlOzsAgMi6VNdvs&sz=w1600",
   "anio": 2023,
-  "estado": "Finalizado",
+  "estado": "En emisión",
   "idioma": "LAT",
   "generos": [
     "Drama",
@@ -24,7 +24,7 @@
           "nombre": "Maomao",
           "etiqueta": "T1 | E1",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -37,7 +37,7 @@
           "nombre": "La boticaria distante",
           "etiqueta": "T1 | E2",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -50,7 +50,7 @@
           "nombre": "La inquietante cuestión del espíritu",
           "etiqueta": "T1 | E3",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -63,7 +63,7 @@
           "nombre": "La amenaza",
           "etiqueta": "T1 | E4",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -76,7 +76,7 @@
           "nombre": "Operaciones encubiertas",
           "etiqueta": "T1 | E5",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -89,7 +89,7 @@
           "nombre": "La fiesta del jardín",
           "etiqueta": "T1 | E6",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -102,7 +102,7 @@
           "nombre": "Vuelta a casa",
           "etiqueta": "T1 | E7",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -115,7 +115,7 @@
           "nombre": "Tallos de trigo",
           "etiqueta": "T1 | E8",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -128,7 +128,7 @@
           "nombre": "¿Suicidio o asesinato?",
           "etiqueta": "T1 | E9",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -141,7 +141,7 @@
           "nombre": "Miel",
           "etiqueta": "T1 | E10",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -154,7 +154,7 @@
           "nombre": "De dos a uno",
           "etiqueta": "T1 | E11",
           "fechaPublicacion": "2026-12-30T19:00:40.165003",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -167,7 +167,7 @@
           "nombre": "El eunuco y la cortesana",
           "etiqueta": "T1 | E12",
           "fechaPublicacion": "2026-12-30T19:00:40.165003",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -180,7 +180,7 @@
           "nombre": "Trabajando en el palacio exterior",
           "etiqueta": "T1 | E13",
           "fechaPublicacion": "2026-12-30T19:00:40.165003",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -193,7 +193,7 @@
           "nombre": "La nueva concubina pura",
           "etiqueta": "T1 | E14",
           "fechaPublicacion": "2026-12-31T10:42:20.746313",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -206,7 +206,7 @@
           "nombre": "Pescado crudo",
           "etiqueta": "T1 | E15",
           "fechaPublicacion": "2026-12-31T10:42:20.746313",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -219,7 +219,7 @@
           "nombre": "Plomo",
           "etiqueta": "T1 | E16",
           "fechaPublicacion": "2026-12-31T10:42:20.746313",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -232,7 +232,7 @@
           "nombre": "Un paseo por la ciudad",
           "etiqueta": "T1 | E17",
           "fechaPublicacion": "2026-12-31T10:42:20.746313",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -245,7 +245,7 @@
           "nombre": "Lakan",
           "etiqueta": "T1 | E18",
           "fechaPublicacion": "2026-12-31T10:42:20.746313",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -258,7 +258,7 @@
           "nombre": "¿Son solo coincidencias?",
           "etiqueta": "T1 | E19",
           "fechaPublicacion": "2026-12-31T10:42:20.746313",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -271,7 +271,7 @@
           "nombre": "Estramonio",
           "etiqueta": "T1 | E20",
           "fechaPublicacion": "2026-12-31T10:42:20.746313",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -284,7 +284,7 @@
           "nombre": "Al rescate",
           "etiqueta": "T1 | E21",
           "fechaPublicacion": "2026-12-31T10:42:20.746313",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -297,7 +297,7 @@
           "nombre": "Rosas azules",
           "etiqueta": "T1 | E22",
           "fechaPublicacion": "2026-12-31T10:42:20.746313",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -310,7 +310,7 @@
           "nombre": "Bálsamo y acederilla",
           "etiqueta": "T1 | E23",
           "fechaPublicacion": "2026-12-31T10:42:20.746313",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -323,7 +323,7 @@
           "nombre": "Jinshi y Maomao",
           "etiqueta": "T1 | E24",
           "fechaPublicacion": "2026-12-31T10:42:20.746313",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -343,7 +343,7 @@
           "nombre": "Maomao y Maomao",
           "etiqueta": "T2 | E1",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -356,7 +356,7 @@
           "nombre": "Caravana",
           "etiqueta": "T2 | E2",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -369,7 +369,7 @@
           "nombre": "Hongos saprófitos",
           "etiqueta": "T2 | E3",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -382,7 +382,7 @@
           "nombre": "Espejos",
           "etiqueta": "T2 | E4",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -395,7 +395,7 @@
           "nombre": "Hada de la luna",
           "etiqueta": "T2 | E5",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -408,7 +408,7 @@
           "nombre": "Tercera vez en el pabellón de cristal",
           "etiqueta": "T2 | E6",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -421,7 +421,7 @@
           "nombre": "El templo de la elección",
           "etiqueta": "T2 | E7",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -434,7 +434,7 @@
           "nombre": "La emperatriz viuda",
           "etiqueta": "T2 | E8",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -447,7 +447,7 @@
           "nombre": "El anterior emperador",
           "etiqueta": "T2 | E9",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -460,7 +460,7 @@
           "nombre": "Una historia de fantasmas",
           "etiqueta": "T2 | E10",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -473,7 +473,7 @@
           "nombre": "La cacería",
           "etiqueta": "T2 | E11",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -486,7 +486,7 @@
           "nombre": "Ka Zuigetsu",
           "etiqueta": "T2 | E12",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -499,7 +499,7 @@
           "nombre": "Los baños",
           "etiqueta": "T2 | E13",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -512,7 +512,7 @@
           "nombre": "El fantasma bailarín",
           "etiqueta": "T2 | E14",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -525,7 +525,7 @@
           "nombre": "Hielo",
           "etiqueta": "T2 | E15",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -538,7 +538,7 @@
           "nombre": "Resentimiento acumulado",
           "etiqueta": "T2 | E16",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -551,7 +551,7 @@
           "nombre": "La aldea del zorro",
           "etiqueta": "T2 | E17",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -564,7 +564,7 @@
           "nombre": "Alquequenje",
           "etiqueta": "T2 | E18",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -577,7 +577,7 @@
           "nombre": "Festival",
           "etiqueta": "T2 | E19",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -590,7 +590,7 @@
           "nombre": "La fortaleza",
           "etiqueta": "T2 | E20",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -603,7 +603,7 @@
           "nombre": "El hoyo",
           "etiqueta": "T2 | E21",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -616,7 +616,7 @@
           "nombre": "La Guardia Real",
           "etiqueta": "T2 | E22",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -629,7 +629,7 @@
           "nombre": "El clan Shi",
           "etiqueta": "T2 | E23",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
@@ -642,11 +642,148 @@
           "nombre": "Un nuevo inicio",
           "etiqueta": "T2 | E24",
           "fechaPublicacion": "2026-12-31T11:20:06.067513",
-          "fechaActualizacion": "2026-12-31T11:20:06.067513",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
           "audios": [
             {
               "idioma": "Latino",
               "videoUrl": "https://www.mp4upload.com/embed-dcv5ngx7lgla.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb46356e-2795-44f8-92e5-45c68a594e7e",
+      "numero": 3,
+      "nombre": "3ra Temporada",
+      "episodios": [
+        {
+          "id": "5456c3a7-85a5-4ac2-86df-72e7be410a4d",
+          "nombre": "Langostas",
+          "etiqueta": "T3 | E1",
+          "fechaPublicacion": "2026-12-31T11:30:57.620909",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://playmogo.com/e/qjgqehm9x9pq"
+            }
+          ]
+        },
+        {
+          "id": "caf5aab3-50ea-49fb-8417-03a7806f0938",
+          "nombre": "La capa de la rata de fuego",
+          "etiqueta": "T3 | E2",
+          "fechaPublicacion": "2026-12-31T11:30:57.620909",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://www.mp4upload.com/embed-r23xznnn1idw.html"
+            }
+          ]
+        },
+        {
+          "id": "9b51c793-8c69-4283-9a83-d8b573175818",
+          "nombre": "Que coman pasteles",
+          "etiqueta": "T3 | E3",
+          "fechaPublicacion": "2026-12-31T11:30:57.620909",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://playmogo.com/e/0vgib6s7fuse"
+            }
+          ]
+        },
+        {
+          "id": "fee1dee2-12be-4f5e-83fc-498619c768a9",
+          "nombre": "El último volumen",
+          "etiqueta": "T3 | E4",
+          "fechaPublicacion": "2026-12-31T11:30:57.620909",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://brittanytotalunder.com/e/8vx8ywvnfo2e"
+            }
+          ]
+        },
+        {
+          "id": "adfacdda-8107-4903-ba97-340200c00c38",
+          "nombre": "La inmortal serpiente blanca",
+          "etiqueta": "T3 | E5",
+          "fechaPublicacion": "2026-12-31T11:30:57.620909",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://playmogo.com/e/1hvajg5g1re2"
+            }
+          ]
+        },
+        {
+          "id": "fcbb6e33-371f-4cf8-b31c-70f142a9cf76",
+          "nombre": "La aldea del papel",
+          "etiqueta": "T3 | E6",
+          "fechaPublicacion": "2026-12-31T11:30:57.620909",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://brittanytotalunder.com/e/1gf7bklbvhgp"
+            }
+          ]
+        },
+        {
+          "id": "84f840e7-84cb-48ed-81b9-ccb694e63cd0",
+          "nombre": "La apuesta",
+          "etiqueta": "T3 | E7",
+          "fechaPublicacion": "2026-12-31T11:30:57.620909",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://brittanytotalunder.com/e/qdtharsacbnw"
+            }
+          ]
+        },
+        {
+          "id": "b0aa3d1a-10c6-42f0-82cc-d5cebc4b11b9",
+          "nombre": "El cáñamo y la religión popular",
+          "etiqueta": "T3 | E8",
+          "fechaPublicacion": "2026-12-31T11:30:57.620909",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://www.mp4upload.com/embed-t3o1tn4qstbn.html"
+            }
+          ]
+        },
+        {
+          "id": "0c746e64-f709-4813-bbd5-b0a5ba134e18",
+          "nombre": "Acumulación de problemas",
+          "etiqueta": "T3 | E9",
+          "fechaPublicacion": "2026-12-31T11:30:57.620909",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://www.mp4upload.com/embed-u6oqzzfn1p6y.html"
+            }
+          ]
+        },
+        {
+          "id": "26020bce-56ce-40cf-a317-b5e1e24c78b7",
+          "nombre": "La capital occidental",
+          "etiqueta": "T3 | E10",
+          "fechaPublicacion": "2026-12-31T11:30:57.620909",
+          "fechaActualizacion": "2026-12-31T11:30:57.620909",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://brittanytotalunder.com/e/sapa0jffpnns"
             }
           ]
         }
