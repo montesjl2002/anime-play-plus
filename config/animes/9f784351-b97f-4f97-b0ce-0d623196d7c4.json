@@ -24,7 +24,7 @@
           "nombre": "Maomao",
           "etiqueta": "T1 | E1",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
           "audios": [
             {
               "idioma": "Latino",
@@ -37,7 +37,7 @@
           "nombre": "La boticaria distante",
           "etiqueta": "T1 | E2",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
           "audios": [
             {
               "idioma": "Latino",
@@ -50,7 +50,7 @@
           "nombre": "La inquietante cuestión del espíritu",
           "etiqueta": "T1 | E3",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
           "audios": [
             {
               "idioma": "Latino",
@@ -63,7 +63,7 @@
           "nombre": "La amenaza",
           "etiqueta": "T1 | E4",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
           "audios": [
             {
               "idioma": "Latino",
@@ -76,7 +76,7 @@
           "nombre": "Operaciones encubiertas",
           "etiqueta": "T1 | E5",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
           "audios": [
             {
               "idioma": "Latino",
@@ -89,7 +89,7 @@
           "nombre": "La fiesta del jardín",
           "etiqueta": "T1 | E6",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
           "audios": [
             {
               "idioma": "Latino",
@@ -102,7 +102,7 @@
           "nombre": "Vuelta a casa",
           "etiqueta": "T1 | E7",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
           "audios": [
             {
               "idioma": "Latino",
@@ -115,7 +115,7 @@
           "nombre": "Tallos de trigo",
           "etiqueta": "T1 | E8",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
           "audios": [
             {
               "idioma": "Latino",
@@ -128,7 +128,7 @@
           "nombre": "¿Suicidio o asesinato?",
           "etiqueta": "T1 | E9",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
           "audios": [
             {
               "idioma": "Latino",
@@ -141,11 +141,50 @@
           "nombre": "Miel",
           "etiqueta": "T1 | E10",
           "fechaPublicacion": "2026-12-27T18:23:02.836985",
-          "fechaActualizacion": "2026-12-27T18:23:02.836985",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
           "audios": [
             {
               "idioma": "Latino",
               "videoUrl": "https://my3cloud.com/e/r0zhlvc7t1wj"
+            }
+          ]
+        },
+        {
+          "id": "dc142f9e-e2e2-4578-af22-cc89a9765d68",
+          "nombre": "De dos a uno",
+          "etiqueta": "T1 | E11",
+          "fechaPublicacion": "2026-12-30T19:00:40.165003",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://www.mp4upload.com/embed-mi983figtnh0.html"
+            }
+          ]
+        },
+        {
+          "id": "d4d2cce3-0134-46d1-ba79-ae4fd4f65382",
+          "nombre": "El eunuco y la cortesana",
+          "etiqueta": "T1 | E12",
+          "fechaPublicacion": "2026-12-30T19:00:40.165003",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://www.mp4upload.com/embed-m13z5xa79jav.html"
+            }
+          ]
+        },
+        {
+          "id": "183e1225-9489-4ce1-814b-8a37d5707608",
+          "nombre": "Trabajando en el palacio exterior",
+          "etiqueta": "T1 | E13",
+          "fechaPublicacion": "2026-12-30T19:00:40.165003",
+          "fechaActualizacion": "2026-12-30T19:00:40.165003",
+          "audios": [
+            {
+              "idioma": "Latino",
+              "videoUrl": "https://www.mp4upload.com/embed-7q0sa9zgztjg.html"
             }
           ]
         }
